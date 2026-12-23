@@ -1,11 +1,12 @@
 # An Unsupervised Analysis of Linguistic Personas in Movie Reviews
 
-This is a research project I completed with the guidance of The Coding School's High School AI Research Program.
+Independent research completed in 2025 with guidance from The Coding School's National AI Research Program for high school students. Presented at the program symposium at Columbia University.
 
-## Directory
+The project explores whether linguistic style can reveal groups of movie reviewers without using sentiment labels. It analyzes stylometric features of 49,586 IMDb reviews, compares unsupervised clustering methods, and identifies five overlapping reviewer personas. The results are exploratory: clusters overlap substantially and do not establish distinct personality types.
 
-[Exploratory Data Analysis](EDA.ipynb)
+## Materials
 
-[Methodology](Methodology.ipynb)
-
-[Research Paper](Paper.pdf)
+- [Research paper](Paper.pdf)
+- [Presentation poster](Poster.png)
+- [Exploratory data analysis](EDA.ipynb)
+- [Methodology](Methodology.ipynb)
